@@ -17,3 +17,14 @@ if x > 5: print("x is greaterthan 5")
 # Short hand if...Else
 
 print("even") if x % 2 == 0 else print("odd")
+
+# Nester if statement
+if x > 0:
+    if x < 20:
+        print("x is a positive number less than 20")
+
+# combinin conditiions
+age = 18
+
+if age >= 18 and age >=21:
+    print("You are between 18 and 21 years old")
